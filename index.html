@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Miskat Hossain Akib | Placement Portfolio & Dashboard</title>
+    <meta name="description" content="Professional portfolio and placement dashboard of Miskat Hossain Akib, Software Engineering student and Full Stack Developer. Powered by Node.js & SQLite.">
+    
+    <!-- Google Fonts: Space Grotesk & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome for Premium Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-theme">
+
+<!-- Ambient Background Glows -->
+<div class="blob blob-1"></div>
+<div class="blob blob-2"></div>
+<div class="blob blob-3"></div>
+
+<!-- Navigation -->
+<nav class="glass-nav">
+    <div class="nav-container">
+        <div class="logo">
+            <span class="gradient-text" id="logo-text">Akib Miskat</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#about" class="nav-link"><i class="fa-solid fa-user"></i> About</a></li>
+            <li><a href="#education" class="nav-link"><i class="fa-solid fa-graduation-cap"></i> Education</a></li>
+            <li><a href="#experience" class="nav-link"><i class="fa-solid fa-briefcase"></i> Experience</a></li>
+            <li><a href="#skills" class="nav-link"><i class="fa-solid fa-code"></i> Skills</a></li>
+            <li><a href="#contact" class="nav-link"><i class="fa-solid fa-envelope"></i> Contact</a></li>
+            <li><a href="/admin" class="btn btn-nav"><i class="fa-solid fa-user-gear"></i> Admin</a></li>
+        </ul>
+        <div class="mobile-toggle" id="mobile-toggle">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+    </div>
+</nav>
+
+<!-- Hero Section -->
+<section class="hero-section container">
+    <div class="hero-grid">
+        <div class="hero-text" data-aos="fade-right">
+            <div class="badge"><span class="badge-dot"></span> Available for Opportunities</div>
+            <h1 class="hero-name">Hi, I'm <span class="gradient-text" id="hero-name-val">Miskat Hossain Akib</span></h1>
+            <h3 class="hero-title" id="hero-title-val">Software Engineering Student | Full Stack Developer</h3>
+            <p class="hero-desc" id="hero-desc-val">
+                Passionate full-stack developer with strong expertise in web development, software engineering, and scalable solutions.
+            </p>
+            <div class="hero-actions">
+                <a href="#contact" class="btn btn-primary"><i class="fa-solid fa-paper-plane"></i> Contact Me</a>
+                <a href="#" id="resume-link" class="btn btn-secondary" target="_blank"><i class="fa-solid fa-file-pdf"></i> View Resume</a>
+            </div>
+            <div class="social-links">
+                <a href="#" id="social-linkedin" target="_blank" class="social-icon"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="#" id="social-github" target="_blank" class="social-icon"><i class="fa-brands fa-github"></i></a>
+                <a href="mailto:akibmiskat@gmail.com" id="social-email" class="social-icon"><i class="fa-solid fa-envelope"></i></a>
+            </div>
+        </div>
+
+        <div class="hero-img-container" data-aos="fade-left">
+            <div class="image-wrapper glass-card">
+                <img src="1768246132857.jpeg" alt="Miskat Hossain Akib" id="profile-img" onerror="this.src='https://cdn-icons-png.flaticon.com/512/3135/3135715.png'">
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- About Section -->
+<section id="about" class="about-section container">
+    <div class="section-header">
+        <h2 class="section-title"><i class="fa-solid fa-user-astronaut text-gradient"></i> About Me</h2>
+        <div class="title-underline"></div>
+    </div>
+    
+    <div class="glass-card about-card">
+        <div class="about-content">
+            <div class="about-icon-box">
+                <i class="fa-solid fa-quote-left"></i>
+            </div>
+            <p class="about-text" id="about-text-val">
+                Loading bio data...
+            </p>
+            <div class="personal-info-grid">
+                <div class="info-item">
+                    <span class="info-label">Specialization:</span>
+                    <span class="info-value">Full Stack Web Engineering</span>
+                </div>
+                <div class="info-item">
+                    <span class="info-label">Current University:</span>
+                    <span class="info-value">Daffodil International University</span>
+                </div>
+                <div class="info-item">
+                    <span class="info-label">Placement Status:</span>
+                    <span class="info-value text-glow">Open for Internships & Jobs</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Education Section -->
+<section id="education" class="education-section container">
+    <div class="section-header">
+        <h2 class="section-title"><i class="fa-solid fa-graduation-cap text-gradient"></i> Education</h2>
+        <div class="title-underline"></div>
+    </div>
+    
+    <div class="timeline-container" id="education-list">
+        <!-- Dynamic Education Cards Injected Here -->
+        <div class="loading-spinner">
+            <i class="fa-solid fa-circle-notch fa-spin"></i> Loading academic history...
+        </div>
+    </div>
+</section>
+
+<!-- Experience Section -->
+<section id="experience" class="experience-section container">
+    <div class="section-header">
+        <h2 class="section-title"><i class="fa-solid fa-briefcase text-gradient"></i> Internship Experience</h2>
+        <div class="title-underline"></div>
+    </div>
+    
+    <div class="experience-container" id="experience-list">
+        <!-- Dynamic Experience Cards Injected Here -->
+        <div class="loading-spinner">
+            <i class="fa-solid fa-circle-notch fa-spin"></i> Loading professional experience...
+        </div>
+    </div>
+</section>
+
+<!-- Skills Section -->
+<section id="skills" class="skills-section container">
+    <div class="section-header">
+        <h2 class="section-title"><i class="fa-solid fa-laptop-code text-gradient"></i> Core Expertise</h2>
+        <div class="title-underline"></div>
+    </div>
+    
+    <div class="glass-card skills-card">
+        <div class="skills-grid" id="skills-list">
+            <!-- Dynamic Skills Injected Here -->
+            <div class="loading-spinner">
+                <i class="fa-solid fa-circle-notch fa-spin"></i> Loading skills set...
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Contact & Message Form Section -->
+<section id="contact" class="contact-section container">
+    <div class="section-header">
+        <h2 class="section-title"><i class="fa-solid fa-paper-plane text-gradient"></i> Get In Touch</h2>
+        <div class="title-underline"></div>
+    </div>
+    
+    <div class="contact-grid">
+        <!-- Contact Info Box -->
+        <div class="contact-info-panel glass-card">
+            <h3>Let's collaborate!</h3>
+            <p>Fill out the form to send a secure message directly to my administrative database. I will review and respond as soon as possible.</p>
+            
+            <div class="contact-details">
+                <div class="contact-detail-item">
+                    <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+                    <div class="contact-text">
+                        <h4>Email</h4>
+                        <p id="contact-email-val">akibmiskat@gmail.com</p>
+                    </div>
+                </div>
+                
+                <div class="contact-detail-item">
+                    <div class="contact-icon"><i class="fa-solid fa-phone"></i></div>
+                    <div class="contact-text">
+                        <h4>Phone</h4>
+                        <p id="contact-phone-val">+8801810432208</p>
+                    </div>
+                </div>
+                
+                <div class="contact-detail-item">
+                    <div class="contact-icon"><i class="fa-solid fa-location-dot"></i></div>
+                    <div class="contact-text">
+                        <h4>Location</h4>
+                        <p>Dhaka, Bangladesh</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Contact Form Box -->
+        <div class="contact-form-panel glass-card">
+            <form id="contact-form">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="form-name"><i class="fa-solid fa-user"></i> Full Name</label>
+                        <input type="text" id="form-name" placeholder="John Doe" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="form-email"><i class="fa-solid fa-envelope"></i> Email Address</label>
+                        <input type="email" id="form-email" placeholder="john@example.com" required>
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="form-phone"><i class="fa-solid fa-phone"></i> Phone Number (Optional)</label>
+                    <input type="text" id="form-phone" placeholder="+8801XXXXXXXXX">
+                </div>
+                
+                <div class="form-group">
+                    <label for="form-message"><i class="fa-solid fa-comment-dots"></i> Message</label>
+                    <textarea id="form-message" rows="5" placeholder="Hi Miskat, I would like to discuss an opportunity..." required></textarea>
+                </div>
+                
+                <button type="submit" class="btn btn-primary btn-block" id="submit-btn">
+                    <span id="btn-text"><i class="fa-solid fa-paper-plane"></i> Send Message</span>
+                    <span id="btn-loader" class="hidden"><i class="fa-solid fa-circle-notch fa-spin"></i> Sending...</span>
+                </button>
+            </form>
+            <div id="form-feedback" class="toast hidden"></div>
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer class="glass-footer">
+    <div class="footer-container">
+        <p class="copyright">© 2026 Miskat Hossain Akib. All rights reserved.</p>
+        <p class="powered">Powered by <span class="gradient-text font-weight-bold">Node.js + SQLite</span></p>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
